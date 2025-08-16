@@ -1,48 +1,56 @@
-<!DOCTYPE html>
-<html lang="de">
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
 <head>
-  <meta charset="UTF-8">
-  <title>Dienstplan App</title>
-  <link rel="stylesheet" href="style.css">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Times; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
+    span.s2 {font: 24.0px 'Apple Color Emoji'; font-kerning: none}
+  </style>
 </head>
 <body>
-  <h1>📅 Dienstplan</h1>
-
-  <section id="form-section">
-    <h2>Neue Schicht anlegen</h2>
-    <form id="shift-form">
-      <label for="name">Mitarbeiter:</label>
-      <input type="text" id="name" required>
-
-      <label for="date">Datum:</label>
-      <input type="date" id="date" required>
-
-      <label for="shift">Schicht:</label>
-      <select id="shift" required>
-        <option value="Frühschicht">Frühschicht</option>
-        <option value="Spätschicht">Spätschicht</option>
-        <option value="Nachtschicht">Nachtschicht</option>
-      </select>
-
-      <button type="submit">➕ Hinzufügen</button>
-    </form>
-  </section>
-
-  <section id="plan-section">
-    <h2>Alle Schichten</h2>
-    <table>
-      <thead>
-        <tr>
-          <th>Mitarbeiter</th>
-          <th>Datum</th>
-          <th>Schicht</th>
-          <th>Aktionen</th>
-        </tr>
-      </thead>
-      <tbody id="shift-table-body"></tbody>
-    </table>
-  </section>
-
-  <script src="script.js"></script>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1">&lt;!DOCTYPE html&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1">&lt;html lang="de"&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1">&lt;head&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta charset="UTF-8"&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">  </span>&lt;title&gt;Dienstplan App&lt;/title&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">  </span>&lt;link rel="stylesheet" href="style.css"&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1">&lt;/head&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1">&lt;body&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">  </span>&lt;h1&gt;</span><span class="s2">📅</span><span class="s1"> Dienstplan&lt;/h1&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000; min-height: 24.0px"><span class="s1"></span><br></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">  </span>&lt;form id="shiftForm"&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">    </span>&lt;input type="text" id="name" placeholder="Name" required&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">    </span>&lt;input type="date" id="date" required&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">    </span>&lt;select id="shift" required&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">      </span>&lt;option value="Frühschicht"&gt;Frühschicht&lt;/option&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">      </span>&lt;option value="Spätschicht"&gt;Spätschicht&lt;/option&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">      </span>&lt;option value="Nachtschicht"&gt;Nachtschicht&lt;/option&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/select&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">    </span>&lt;button type="submit"&gt;</span><span class="s2">➕</span><span class="s1"> Schicht eintragen&lt;/button&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/form&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000; min-height: 24.0px"><span class="s1"></span><br></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">  </span>&lt;h2&gt;</span><span class="s2">📋</span><span class="s1"> Übersicht&lt;/h2&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">  </span>&lt;table&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">    </span>&lt;thead&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">      </span>&lt;tr&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">        </span>&lt;th&gt;Name&lt;/th&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">        </span>&lt;th&gt;Datum&lt;/th&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">        </span>&lt;th&gt;Schicht&lt;/th&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">      </span>&lt;/tr&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/thead&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">    </span>&lt;tbody id="shiftList"&gt;&lt;/tbody&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">  </span>&lt;/table&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000; min-height: 24.0px"><span class="s1"></span><br></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1"><span class="Apple-converted-space">  </span>&lt;script src="script.js"&gt;&lt;/script&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1">&lt;/body&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px Helvetica; -webkit-text-stroke: #000000"><span class="s1">&lt;/html&gt;</span></h1>
+<h1 style="margin: 0.0px 0.0px 16.1px 0.0px; font: 24.0px 'Apple Color Emoji'; -webkit-text-stroke: #000000; min-height: 32.0px"><span class="s1"></span><br></h1>
+<p class="p4"><span class="s1"></span><br></p>
 </body>
 </html>

@@ -1,24 +1,20 @@
 body {
   font-family: Arial, sans-serif;
   margin: 20px;
-  background: #f4f6f8;
+  background: #f9f9f9;
+}
+
+h1 {
   color: #333;
 }
 
-h1, h2 {
-  color: #2c3e50;
-}
-
 form {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
   margin-bottom: 20px;
 }
 
-form input, form select, form button {
+input, select, button {
+  margin: 5px;
   padding: 8px;
-  font-size: 14px;
 }
 
 table {
@@ -27,25 +23,13 @@ table {
   background: #fff;
 }
 
-table, th, td {
-  border: 1px solid #ddd;
-}
-
 th, td {
+  border: 1px solid #ccc;
   padding: 8px;
-  text-align: left;
+  text-align: center;
 }
 
-button {
-  cursor: pointer;
+th {
+  background: #eee;
 }
 
-button.edit {
-  background: #f39c12;
-  color: white;
-}
-
-button.delete {
-  background: #e74c3c;
-  color: white;
-}
